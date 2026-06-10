@@ -1,0 +1,101 @@
+/**
+ * Represents all data that should be stored for a player
+ *
+ * @remarks Can only contain JSON data types
+ */
+export type PlayerSession = {
+
+    previousRoom: string | undefined;
+    /** Alias of the room the player is in */
+    currentRoom: string;
+    /** List of game object aliases the player owns */
+    inventory: string[];
+    hand: string;
+    blueprint: boolean;
+    talkedWithBarista: boolean;
+    talkedWithMrf: boolean;
+    talkedWithRodger: boolean;
+    talkedWithSally: boolean;
+    placedPaper: boolean;
+    decryptedPaper: boolean;
+    openedCodelock: boolean;
+    drankWater: boolean;
+    pickedUpWater: boolean;
+    newsPaperOpen: boolean;
+    ropeCut: boolean;
+    baristaKnowsAvenge: boolean;
+    askedForDrink: boolean;
+    accompliceSummoned: boolean;
+    getCoffee: boolean;
+    drankCoffee: boolean;
+    waterTapOpen: boolean;
+    blackOut: boolean;
+    pickedUpCarKey: boolean;
+    SallyGone: boolean;
+    cafeteriaClosetOpened: boolean;
+    talkedToMark: boolean;
+    markElectrocuteStart: boolean;
+    markElectrocuted: boolean;
+    markDead: boolean;
+    pickedUpScrewDriver: boolean;
+    tableDoorIsOpen: boolean;
+    cafeteriaTableHasItem: boolean;
+    pickedUpCafeteriaKey: boolean;
+    wentToCafeteriaTable: string[];
+    cafeteriaClosedIsUnlocked: boolean;
+    cafeteriaDoorOpen: boolean;
+    goingToGeneratorAllowed: boolean;
+    downRightScrewHealth: number;
+    downLeftScrewHealth: number;
+    upRightScrewHealth: number;
+    upLeftScrewHealth: number;
+    downRightScrew: boolean;
+    downLeftScrew: boolean;
+    upRightScrew: boolean;
+    upLeftScrew: boolean;
+    downRightScrewOpen: boolean;
+    downLeftScrewOpen: boolean;
+    upRightScrewOpen: boolean;
+    upLeftScrewOpen: boolean;
+    generatorDoorOpen: boolean;
+    cutGreenWire: boolean;
+    cutRedWire: boolean;
+    normalScrew: string;
+    almostElectricScrew: boolean;
+    goingToGeneratorAllowedMessage: boolean;
+    generatorGameContinue: boolean;
+    screwScrewing: boolean;
+    openKastLa: boolean;
+    pickedUpBattery: boolean;
+    pickedUpKnife: boolean;
+    boxWithGunOpened: boolean;
+    pickedUpGun: boolean;
+    pickedUpHammer: boolean;
+    visitedPrincipalRoom: boolean;
+    principalBookOpened: boolean;
+    talkedWithFiona: boolean;
+    talkedWithFiona2: boolean;
+    principalKeyBroke: boolean;
+    pickedUpBreakingKey: boolean;
+    principalPaperOpen: boolean;
+    fionaDead: boolean;
+    wasInPrincipalRoom: boolean;
+    lampLit: boolean;
+    radioThing1: number;
+    radioThing2: number;
+    radioThing3: number;
+    radioOpened: boolean;
+    pickedUpRadioKey: boolean;
+    principalToNorthHallDoorOpen: boolean;
+    principalTopDrawerOpen: boolean;
+    principalBottomDrawerOpen: boolean;
+    placedCable: boolean;
+    finishedTablet: boolean;
+    telephoneCharged: boolean;
+    copsCalled: boolean;
+    flashlightCharged: boolean;
+    principalDoorBroken: boolean;
+    lastSentText: string[];
+    brokeBarricade: boolean;
+    panicPoints: number;
+};
